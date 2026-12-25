@@ -1,0 +1,2 @@
+# finzzcloud-status
+Monitoring Server

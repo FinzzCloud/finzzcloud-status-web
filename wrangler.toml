@@ -1,0 +1,9 @@
+name = "finzzcloud-status"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+[vars]
+AGENT_URL = "https://agent.finzzcloud.my.id/metrics"
+[[d1_databases]]
+binding = "DB"
+database_name = "finzz-status"
+database_id = "ISI_DATABASE_ID"

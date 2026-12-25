@@ -1,0 +1,14 @@
+@import "tailwindcss";
+:root{--bg:#fafafa;--card:#fff;--fg:#000;--mut:#666;--bd:#e5e5e5;color-scheme:light}
+:root[data-theme=dark]{--bg:#000;--card:#141414;--fg:#fff;--mut:#aaa;--bd:#2a2a2a;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:'IBM Plex Sans',system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(1.6rem,5vw,2.5rem);font-weight:600}
+h2{font-weight:600;margin:2rem 0 .75rem}
+.muted{color:var(--mut);font-size:.875rem}
+.line{border-bottom:1px solid var(--bd)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:1rem;min-width:0}
+.big{font-size:2rem;font-weight:500}
+.chart{height:64px;position:relative;margin-top:.5rem}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mut);margin-right:6px}
+.up{background:#16a34a}.slow{background:#ca8a04}.down{background:#dc2626}
+button{padding:10px;cursor:pointer}

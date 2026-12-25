@@ -1,0 +1,11 @@
+name = "finzz-collector"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+[triggers]
+crons = ["* * * * *"]
+[vars]
+AGENT_URL = "https://agent.finzzcloud.my.id/metrics"
+[[d1_databases]]
+binding = "DB"
+database_name = "finzz-status"
+database_id = "b713eefa-3a0b-4013-864f-99c11fbd3daf"

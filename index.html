@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FinzzCloud Status</title><link rel="icon" href="/favicon.ico">
+<script>try{var t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<div class="max-w-6xl mx-auto px-4 pb-12">
+<header class="flex items-center justify-between py-4 line">
+  <strong>FinzzCloud Status</strong>
+  <button id="theme" aria-label="Ganti tema"><i data-lucide="sun-moon"></i></button>
+</header>
+<main>
+  <section class="py-8"><h1 id="overall" aria-live="polite">Memuat status</h1><p id="updated" class="muted"></p></section>
+  <div id="maintenance"></div>
+  <h2>Layanan</h2><div id="services" class="grid gap-3 md:grid-cols-3"><p class="muted">Menunggu data.</p></div>
+  <h2>Monitoring VPS <small id="vpsState" class="muted"></small></h2>
+  <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" id="vps"></div>
+  <p id="detail" class="muted mt-3"></p>
+  <h2>Riwayat gangguan</h2><div id="incidents"></div>
+</main>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body></html>
